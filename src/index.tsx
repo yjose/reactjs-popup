@@ -303,7 +303,12 @@ export const Popup = forwardRef<PopupActions, PopupProps>(
             </div>
           )}
           {children && typeof children === 'function'
-            ? children(closePopup, isOpen)
+            ? (
+                children as (
+                  close: () => void,
+                  isOpen: boolean
+                ) => React.ReactNode
+              )(closePopup, isOpen)
             : children}
         </div>
       );

@@ -28,9 +28,9 @@ export interface PopupProps {
   nested?: boolean;
   defaultOpen?: boolean;
   on?: EventType | EventType[];
-  children: React.ReactNode;
-
-  //| ((close: () => void, isOpen: boolean) => React.ReactNode);
+  children:
+    | React.ReactNode
+    | ((close: () => void, isOpen: boolean) => React.ReactNode);
   position?: PopupPosition | PopupPosition[];
   offsetX?: number;
   offsetY?: number;

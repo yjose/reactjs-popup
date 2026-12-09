@@ -55,7 +55,7 @@ const PopupAsFunc = ({ ...props }: Partial<PopupProps>) => {
           </Button>
         )}
       >
-        {(close: Function) => (
+        {(close) => (
           <div>
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus
             suscipit iusto necessitatibus ipsam. Nostrum recusandae ea quis
